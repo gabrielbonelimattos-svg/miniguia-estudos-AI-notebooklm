@@ -56,6 +56,8 @@ Se fizer sentido para você, é só me responder com um "Pode montar" que eu pre
  - A História da Inteligência Artificial - Documentário Independente - (https://www.youtube.com/watch?v=mvU9-HrnhEM)
  - IA versus aprendizado de máquina versus deep learning versus redes neurais | IBM - (https://www.ibm.com/br-pt/think/topics/ai-vs-machine-learning-vs-deep-learning-vs-neural-networks)
  - GitHub - krishnaik06/Roadmap-To-Learn-Generative-AI-In-2025 - (https://github.com/krishnaik06/Roadmap-To-Learn-Generative-AI-In-2025)
+ - Machine Learning Explicado - Ciência Todo Dia - (https://www.youtube.com/watch?v=0PrOA2JK6GQ)
+ - Como uma IA funciona? - CursoemVideo Inteligência Artificial - (https://www.youtube.com/watch?v=Sho2hvTQxKE)
 
 
 
